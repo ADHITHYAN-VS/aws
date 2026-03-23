@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic EC2 App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Cloud Note</h1>
+            <p>Simple dynamic website for AWS EC2</p>
+        </header>
+        
+        <main>
+            <section class="input-section">
+                <input type="text" id="userInput" placeholder="Type something to store..." maxlength="100">
+                <button id="submitBtn">Save to DB</button>
+            </section>
+
+            <section class="data-section">
+                <h2>Stored Insights</h2>
+                <div id="dataList" class="data-list">
+                    <!-- Data will be loaded here -->
+                    <p class="loading">Fetching data...</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Ready for GitHub & EC2 Deployment</p>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
